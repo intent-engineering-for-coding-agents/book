@@ -2,11 +2,11 @@
 type: home
 layout: home
 title: Intent Engineering for Coding Agents
-description: "Intent Engineering for Coding Agents: How humans and coding agents design software together"
+description: "Intent Engineering for Coding Agents: How to Specify Changes and Verify What Agents Build"
 hero:
   name: Intent Engineering
   text: for Coding Agents
-  tagline: How humans and coding agents design software together.
+  tagline: How to Specify Changes and Verify What Agents Build
   image:
     light: /logo-light.svg
     dark: /logo-dark.svg

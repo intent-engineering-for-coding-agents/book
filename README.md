@@ -5,7 +5,7 @@ title: Intent Engineering for Coding Agents
 
 # Intent Engineering for Coding Agents
 
-How humans and coding agents design software together.
+How to Specify Changes and Verify What Agents Build
 
 This repository holds the VitePress source for the book *Intent Engineering for Coding Agents*, a practical guide for senior developers who already use coding agents in real codebases. The focus is designing source-controlled collaboration so coding agents work from human decisions, not from guesswork.
 

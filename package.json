@@ -2,7 +2,7 @@
   "name": "intent-engineering-for-coding-agents",
   "version": "1.0.0",
   "private": true,
-  "description": "Intent Engineering for Coding Agents: How humans and coding agents design software together",
+  "description": "Intent Engineering for Coding Agents: How to Specify Changes and Verify What Agents Build",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
